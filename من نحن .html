@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moseqate - من نحن</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="بيب.png">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+</head>
+
+<body>
+
+<header>
+    <div class="top_header">
+        <div class="contenar">
+
+            <a href="index.html" class="logo">
+                <img src="بيب.png" alt="logo">
+            </a>
+
+            <form class="sersh_box">
+                <div class="selct_box">
+                    <select>
+                        <option>All Categories</option>
+                        <option>Guitars</option>
+                        <option>Pianos</option>
+                        <option>Ouds</option>
+                        <option>Violins</option>
+                        <option>Drums</option>
+                        <option>Accessories</option>
+                    </select>
+                </div>
+
+                <input type="text" placeholder="Search for product">
+
+                <button type="submit">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </form>
+
+        </div>
+    </div>
+</header>
+
+<nav class="navbar">
+    <div class="container">
+        <a href="index.html">الصفحة الرئيسية</a>
+        <a href="shop.html">المتجر</a>
+        <a href="من نحن .html" class="active">من نحن</a>
+        <a href="سلة المشتريات.html">سلة المشتريات</a>
+    </div>
+</nav>
+
+<div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+
+        <div class="swiper-slide">
+            <a href="shop.html">
+                <img src="دعايه بيانو.png" alt="Piano">
+            </a>
+        </div>
+
+        <div class="swiper-slide">
+            <a href="shop.html">
+                <img src="دعايه حيتار.png" alt="Guitar">
+            </a>
+        </div>
+
+    </div>
+
+    <div class="swiper-pagination"></div>
+</div>
+
+<section class="about-section">
+    <div class="container">
+        <h2>عن موسيقاتي (Moseqate)</h2>
+        <p class="about-desc">
+            مرحباً بكم في <strong>موسيقاتي</strong>، الوجهة الأولى لكل شغوف بعالم الأنغام والألحان. نحن لسنا مجرد متجر لبيع الآلات الموسيقية، بل نحن مجتمع يجمع بين الفن، الجودة، والإلهام. تخصصنا هو توفير أفضل الآلات الموسيقية العالمية التي تلبي تطلعات المبتدئين والمحترفين على حد سواء.
+        </p>
+        
+        <div class="about-cards">
+            <div class="about-card">
+                <i class="fa-solid fa-music"></i>
+                <h4>جودة أصيلة</h4>
+                <p>نختار آلاتنا بعناية فائقة لضمان نقاء الصوت ومتانة الصنع العالية.</p>
+            </div>
+            
+            <div class="about-card">
+                <i class="fa-solid fa-guitar"></i>
+                <h4>تنوع لا محدود</h4>
+                <p>من البيانو الكلاسيكي إلى الجيتار الحديث، كل ما تحتاجه للفن تحت سقف واحد.</p>
+            </div>
+            
+            <div class="about-card">
+                <i class="fa-solid fa-heart"></i>
+                <h4>شغف الخدمة</h4>
+                <p>فريقنا مستعد دائماً لمساعدتك في اختيار الآلة المثالية لرحلتك الفنية القادمة.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="footer-box">
+    <div class="footer-logo">
+        <img src="image0-removebg-preview.png" alt="logo">
+    </div>
+
+    <p>تم تصميم الموقع بواسطة <span>زيد بطاح </span> © 2026</p>
+    <div class="social">
+        <a href="https://www.instagram.com/za._.xe?igsh=bTl4YnNnMGlmMnlo" target="_blank">
+            <i class="fa-brands fa-instagram"></i> Instagram
+        </a>
+
+        <a href="https://www.snapchat.com/add/za10xe?share_id=psGnWBP_Hv0&locale=en-US" target="_blank">
+            <i class="fa-brands fa-snapchat"></i> Snapchat
+        </a>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+<script>
+var swiper = new Swiper(".mySwiper", {
+    loop: true,
+    autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+    },
+    pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+    },
+});
+
+document.querySelector(".sersh_box").addEventListener("submit", function(e) {
+    e.preventDefault(); 
+    const input = this.querySelector("input").value;
+    if (input.trim() !== "") {
+        alert("You searched for: " + input);
+    }
+});
+</script>
+
+</body>
+</html>

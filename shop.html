@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moseqate - عالم الموسيقى</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="بيب.png">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+</head>
+
+<body>
+
+<header>
+    <div class="top_header">
+        <div class="contenar">
+
+            <a href="index.html" class="logo">
+                <img src="بيب.png" alt="logo">
+            </a>
+
+            <form class="sersh_box">
+                <div class="selct_box">
+                    <select>
+                        <option>All Categories</option>
+                        <option>Guitars</option>
+                        <option>Pianos</option>
+                        <option>Ouds</option>
+                        <option>Violins</option>
+                        <option>Drums</option>
+                        <option>Accessories</option>
+                    </select>
+                </div>
+
+                <input type="text" placeholder="Search for product">
+
+                <button type="submit">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </form>
+
+            <div class="cart_icon" style="cursor: pointer; position: relative;">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="item_heder" id="cart-count-header">0</span>
+            </div>
+
+        </div>
+    </div>
+</header>
+
+<nav class="navbar">
+    <div class="container">
+        <a href="index.html">الصفحة الرئيسية</a>
+        <a href="shop.html">المتجر</a>
+        <a href="من نحن .html">من نحن</a>
+        <a href="تواصل معنا.html">تواصل معنا</a>
+        <a href="سلة المشتريات.html">سلة المشتريات</a>
+
+    </div>
+</nav>
+
+<div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+        <div class="swiper-slide">
+            <a href="shop.html">
+                <img src="دعايه بيانو.png" alt="Piano">
+            </a>
+        </div>
+        <div class="swiper-slide">
+            <a href="shop.html">
+                <img src="دعايه حيتار.png" alt="Guitar">
+            </a>
+        </div>
+    </div>
+    <div class="swiper-pagination"></div>
+</div>
+
+<section id="about-moseqate">
+    <div class="container" >
+        <h2>عن موسيقاتي (Moseqate)</h2>
+        <p>
+            مرحباً بكم في <strong>موسيقاتي</strong>، الوجهة الأولى لكل شغوف بعالم الأنغام والألحان. تخصصنا هو توفير أفضل الآلات الموسيقية العالمية التي تلبي تطلعات المبتدئين والمحترفين.
+        </p>
+    </div>
+</section>
+
+<div class="banner">
+    <div class="container">
+        <div class="box" style="position: relative;">
+            <a href="shop.html" class="link_button">
+                <img src="bass_guitar-removebg-preview.png" alt="Guitar">
+                <div class="text">
+                    <h5>Guitar Acoustic</h5>
+                    <h5>High Quality Wooden Sound</h5>
+                    <div class="sale"><span>$520</span></div>
+                </div>
+            </a>
+            <button class="add-to-cart-btn" data-id="1" data-name="Guitar Acoustic" data-price="520" data-img="/صور/bass_guitar-removebg-preview.png" style="background: #ff5722; color: #fff; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin-top: 10px;">أضف للسلة</button>
+        </div>
+    </div>
+</div>
+
+<div class="banner">
+    <div class="container">
+        <div class="box" style="position: relative;">
+            <a href="shop.html" class="link_button">
+                <img src="violin-removebg-preview.png" alt="Violin">
+                <div class="text">
+                    <h5>Classic Violin</h5>
+                    <h5>Elegant & Smooth Sound</h5>
+                    <div class="sale"><span>$450</span></div>
+                </div>
+            </a>
+            <button class="add-to-cart-btn" data-id="2" data-name="Classic Violin" data-price="450" data-img="/صور/violin-removebg-preview.png" style="background: #ff5722; color: #fff; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin-top: 10px;">أضف للسلة</button>
+        </div>
+    </div>
+</div>
+
+<div class="banner">
+    <div class="container">
+        <div class="box" >
+            <a href="shop.html" class="link_button">
+                <img src="Electronic_Piano-removebg-preview.png" alt="Piano">
+                <div class="text">
+                    <h5>Digital Piano</h5>
+                    <h5>Professional 88 Keys</h5>
+                    <div class="sale"><span>$880</span></div>
+                </div>
+            </a>
+            <button class="add-to-cart-btn" data-id="3" data-name="Digital Piano" data-price="880" data-img="/صور/Electronic_Piano-removebg-preview.png" style="background: #ff5722; color: #fff; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin-top: 10px;">أضف للسلة</button>
+        </div>
+    </div>
+</div>
+
+<div class="banner">
+    <div class="container">
+        <div class="box">
+            <a href="shop.html" class="link_button">
+                <img src="Trumpet-removebg-preview.png" alt="Trumpet">
+                <div class="text">
+                    <h5>Trumpet</h5>
+                    <h5>Professional Brass Trumpet</h5>
+                    <div class="sale"><span>$350</span></div>
+                </div>
+            </a>
+            <button class="add-to-cart-btn" data-id="4" data-name="Trumpet" data-price="350" data-img="/صور/Trumpet.png" style="background: #ff5722; color: #fff; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin-top: 10px;">أضف للسلة</button>
+        </div>
+    </div>
+</div>
+
+<div class="banner">
+    <div class="container">
+        <div class="box">
+            <a href="shop.html" class="link_button">
+                <img src="clarinet-removebg-preview.png" alt="Clarinet">
+                <div class="text">
+                    <h5>Clarinet</h5>
+                    <h5>Professional Woodwind Instrument</h5>
+                    <div class="sale"><span>$420</span></div>
+                </div>
+            </a>
+            <button class="add-to-cart-btn" data-id="5" data-name="Clarinet" data-price="420" data-img="/صور/Clarinet.png" style="background: #ff5722; color: #fff; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin-top: 10px;">أضف للسلة</button>
+        </div>
+    </div>
+</div>
+<div class="banner">
+    <div class="container">
+        <div class="box" >
+            <a href="shop.html" class="link_button">
+                <img src="drum-removebg-preview.png" alt="Drum">
+                <div class="text">
+                    <h5>Drum Set</h5>
+                    <h5>Professional Acoustic Drum Kit</h5>
+                    <div class="sale"><span>$750</span></div>
+                </div>
+            </a>
+            <button class="add-to-cart-btn" data-id="6" data-name="Drum Set" data-price="750" data-img="/صور/Drum.png" style="background: #ff5722; color: #fff; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin-top: 10px;">أضف للسلة</button>
+        </div>
+    </div>
+</div>
+<div class="banner">
+    <div class="container">
+        <div class="box" >
+            <a href="shop.html" class="link_button">
+                <img src="Cajon-removebg-preview.png" alt="Cajon">
+                <div class="text">
+                    <h5>Cajon</h5>
+                    <h5>Professional Percussion Box Drum</h5>
+                    <div class="sale"><span>$180</span></div>
+                </div>
+            </a>
+            <button class="add-to-cart-btn" data-id="7" data-name="Cajon" data-price="180" data-img="/صور/Cajon.png" style="background: #ff5722; color: #fff; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin-top: 10px;">أضف للسلة</button>
+        </div>
+    </div>
+</div>
+<div class="banner">
+    <div class="container">
+        <div class="box" >
+            <a href="shop.html" class="link_button">
+                <img src="harmonica-removebg-preview.png" alt="Harmonica">
+                <div class="text">
+                    <h5>Harmonica</h5>
+                    <h5>Professional Blues Harmonica</h5>
+                    <div class="sale"><span>$60</span></div>
+                </div>
+            </a>
+            <button class="add-to-cart-btn" data-id="8" data-name="Harmonica" data-price="60" data-img="/صور/Harmonica.png" style="background: #ff5722; color: #fff; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin-top: 10px;">أضف للسلة</button>
+        </div>
+    </div>
+</div>
+
+
+<div class="footer-box">
+    <p>تم تصميم الموقع بواسطة <span>زيد بطاح </span>  2026</p>
+    <div class="social">
+        <a href="https://www.instagram.com/za._.xe?igsh=bTl4YnNnMGlmMnlo" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a>
+        <a href="https://www.snapchat.com/add/za10xe?share_id=psGnWBP_Hv0&locale=en-US" target="_blank"><i class="fa-brands fa-snapchat"></i> Snapchat</a>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+<script>
+// تفعيل السلايدر
+var swiper = new Swiper(".mySwiper", {
+    loop: true,
+    autoplay: { delay: 3000, disableOnInteraction: false },
+    pagination: { el: ".swiper-pagination", clickable: true },
+});
+
+// مصفوفة لتخزين عناصر السلة
+let cartData = [];
+
+const cartDOM = document.querySelector(".cart");
+const openCart = document.querySelector(".cart_icon");
+const closeCart = document.querySelector(".close_cart");
+const cartContainer = document.getElementById("cart-products-container");
+const cartTotalDOM = document.getElementById("cart-total-price");
+const cartCountHeader = document.getElementById("cart-count-header");
+const cartCountInternal = document.getElementById("cart-count-internal");
+
+// فتح وإغلاق السلة
+openCart.addEventListener("click", () => cartDOM.classList.add("active"));
+closeCart.addEventListener("click", () => cartDOM.classList.remove("active"));
+
+// الاستماع لأزرار "أضف للسلة"
+document.querySelectorAll(".add-to-cart-btn").forEach(button => {
+    button.addEventListener("click", (e) => {
+        const id = button.getAttribute("data-id");
+        const name = button.getAttribute("data-name");
+        const price = parseFloat(button.getAttribute("data-price"));
+        const img = button.getAttribute("data-img");
+
+        addToCart(id, name, price, img);
+    });
+});
+
+// وظيفة إضافة منتج أو زيادة كميته
+function addToCart(id, name, price, img) {
+    const existingItem = cartData.find(item => item.id === id);
+
+    if (existingItem) {
+        existingItem.quantity += 1;
+    } else {
+        cartData.push({ id, name, price, img, quantity: 1 });
+    }
+    updateCartUI();
+}
+
+// وظيفة تحديث واجهة السلة بالكامل
+function updateCartUI() {
+    cartContainer.innerHTML = "";
+    let total = 0;
+    let itemCount = 0;
+
+    cartData.forEach(item => {
+        total += item.price * item.quantity;
+        itemCount += item.quantity;
+
+        const productHTML = `
+            <div class="iitem_in_cart" style="display: flex; align-items: center; justify-content: space-between; padding: 10px; border-bottom: 1px solid #eee;">
+                <img src="${item.img}" alt="${item.name}" style="width: 60px; height: auto;">
+                <div class="contact" style="flex: 1; padding: 0 10px;">
+                    <h4>${item.name}</h4>
+                    <p class="price_item">$${item.price * item.quantity}</p>
+                    <div class="qouintete_cointrol" style="display: flex; align-items: center; gap: 5px;">
+                        <button class="decresc_coointetety" onclick="changeQuantity('${item.id}', -1)" style="padding: 2px 8px; cursor:pointer;">-</button>
+                        <span class="qouintete">${item.quantity}</span>
+                        <button class="intersnc_coointetety" onclick="changeQuantity('${item.id}', 1)" style="padding: 2px 8px; cursor:pointer;">+</button>
+                    </div>
+                    <button class="delet" onclick="removeItem('${item.id}')" style="background:none; border:none; color:red; cursor:pointer; margin-top:5px;">
+                        <i class="fa-solid fa-trash-can"></i>
+                    </button>
+                </div>
+            </div>
+        `;
+        cartContainer.insertAdjacentHTML("beforeend", productHTML);
+    });
+
+    // تحديث المجموع والأعداد
+    cartTotalDOM.innerText = `$${total}`;
+    cartCountHeader.innerText = itemCount;
+    cartCountInternal.innerText = itemCount;
+}
+
+// تغيير الكمية بالزائد أو الناقص
+function changeQuantity(id, amount) {
+    const item = cartData.find(item => item.id === id);
+    if (item) {
+        item.quantity += amount;
+        if (item.quantity <= 0) {
+            removeItem(id);
+        } else {
+            updateCartUI();
+        }
+    }
+}
+
+// حذف عنصر نهائياً
+function removeItem(id) {
+    cartData = cartData.filter(item => item.id !== id);
+    updateCartUI();
+}
+
+// زر إتمام عملية الطلب
+document.getElementById("checkout-btn").addEventListener("click", () => {
+    if (cartData.length === 0) {
+        alert("السلة فارغة حالياً، يرجى إضافة منتجات أولاً!");
+    } else {
+        alert("تم استلام طلبك بنجاح! شكراً لتسوقك من موسيقاتي.");
+        cartData = []; // تفريغ السلة بعد الطلب
+        updateCartUI();
+        cartDOM.classList.remove("active");
+    }
+});
+</script>
+
+</body>
+</html>

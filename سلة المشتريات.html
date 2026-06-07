@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moseqate - سلة المشتريات</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="بيب.png">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <div class="top_header">
+        <div class="contenar">
+
+            <a href="index.html" class="logo">
+                <img src="بيب.png" alt="logo">
+            </a>
+
+            <form class="sersh_box">
+                <div class="selct_box">
+                    <select>
+                        <option>All Categories</option>
+                    </select>
+                </div>
+                <input type="text" placeholder="Search for product">
+                <button type="submit">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </form>
+
+        </div>
+    </div>
+</header>
+
+<nav class="navbar">
+    <div class="container">
+        <a href="index.html">الصفحة الرئيسية</a>
+        <a href="shop.html">المتجر</a>
+        <a href="من نحن .html">من نحن</a>
+        <a href="تواصل معنا.html">تواصل معنا</a>
+        <a href="سلة المشتريات.html">سلة المشتريات</a>
+    </div>
+</nav>
+
+<section class="cart-page-section">
+    <div class="container">
+        <h2 class="cart-page-title">🛒 سلة المشتريات الخاصة بك</h2>
+        
+        <div id="cart-table-wrapper">
+            </div>
+
+        <div class="cart-summary-box">
+            <h3>الإجمالي الكلي: <span id="total-price-display">0 JOD</span></h3>
+            <button class="checkout-submit-btn" id="checkout-action">تأكيد الطلب وشراء المنتجات</button>
+        </div>
+    </div>
+</section>
+
+<div class="footer-box">
+    <div class="footer-logo">
+        <img src="image0-removebg-preview.png" alt="logo">
+    </div>
+
+    <p>تم تصميم الموقع بواسطة <span>زيد بطاح </span> © 2026</p>
+    <div class="social">
+        <a href="https://www.instagram.com/za._.xe?igsh=bTl4YnNnMGlmMnlo" target="_blank">
+            <i class="fa-brands fa-instagram"></i> Instagram
+        </a>
+        <a href="https://www.snapchat.com/add/za10xe?share_id=psGnWBP_Hv0&locale=en-US" target="_blank">
+            <i class="fa-brands fa-snapchat"></i> Snapchat
+        </a>
+    </div>
+</div>
+
+<script>
+// جلب البيانات المخزنة في السلة
+let currentCart = JSON.parse(localStorage.getItem("moseqateCart")) || [];
+
+const tableWrapper = document.getElementById("cart-table-wrapper");
+const totalPriceDisplay = document.getElementById("total-price-display");
+
+function renderCart() {
+    tableWrapper.innerHTML = "";
+    let totalSum = 0;
+
+    if (currentCart.length === 0) {
+        tableWrapper.innerHTML = `<p class="empty-msg">السلة فارغة حالياً.. اذهب للمتجر وأضف بعض الآلات الموسيقية! 🎵</p>`;
+        totalPriceDisplay.innerText = "0 JOD";
+        return;
+    }
+
+    currentCart.forEach((product, index) => {
+        let productTotal = product.price * product.quantity;
+        totalSum += productTotal;
+
+        let productRow = `
+            <div class="cart-page-item">
+                <img src="${product.image}" alt="${product.name}">
+                <div class="item-details">
+                    <h4>${product.name}</h4>
+                    <p>السعر: ${product.price} JOD</p>
+                </div>
+                <div class="quantity-controls">
+                    <button onclick="updateQty(${index}, -1)">-</button>
+                    <span>${product.quantity}</span>
+                    <button onclick="updateQty(${index},
